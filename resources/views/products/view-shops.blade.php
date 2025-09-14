@@ -1,7 +1,7 @@
 @extends('products.main', [
 'mainClasses' => ['app-ly-max-width'],
 'title' => "$product->code ",
-'titleclasses'=> ['app-cl-code'],
+'titleClasses'=> ['app-cl-code'],
 'subTitle'=> 'Shops',
 ])
 

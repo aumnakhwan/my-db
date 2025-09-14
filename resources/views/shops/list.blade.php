@@ -23,16 +23,17 @@
     </search>
 
     <div class="app-cmp-links-bar">
-        <nav>
-            <ul class="app-cmp-links">
-                <li>
-                    <a href="{{ route('shops.create-form') }}">New Shop</a>
-                </li>
-            </ul>
-        </nav>
-
+    <nav>
+        <ul class="app-cmp-links">
+            <li>
+                <a href="{{ route('shops.create-form') }}">New Shop</a>
+            </li>
+        </ul>
+    </nav>
+    <div>
         {{ $shops->withQueryString()->links() }}
     </div>
+</div>
 @endsection
 
 @section('content')

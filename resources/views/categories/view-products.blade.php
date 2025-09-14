@@ -1,7 +1,7 @@
 @extends('categories.main', [
 'mainClasses' => ['app-ly-max-width'],
 'title' => "$category->code ",
-'titleclasses'=> ['app-cl-code'],
+'titleClasses'=> ['app-cl-code'],
 'subTitle'=> 'Products',
 ])
 
@@ -53,7 +53,7 @@
              <tr>
                 <th>Code</th>
                 <th>Name</th>
-                <th>Category</th>
+              
                 <th>Price</th>
                 <th>No. of Shops</th>
             </tr>
@@ -71,15 +71,7 @@
                         </a>
                     </td>
                     <td>{{ $product->name }}</td>
-                    <td>
-                        @if ($product->category)
-                            <a href="{{ route('categories.view', ['category' => $product->category->code]) }}">
-                                {{ $product->category->name }}
-                            </a>
-                        @else
-                            N/A
-                        @endif
-                    </td>
+                    
                     
                     <td class="app-cl-number">{{ number_format($product->price, 2) }}</td>
                      

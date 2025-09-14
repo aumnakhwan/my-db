@@ -35,7 +35,7 @@
 
     <main id="app-cmp-main-content" @class($mainClasses ?? [])>
         <header>
-            <h1> {{ $title }}</h1>
+            <h1>@yield('title', $title)</h1>
             @yield('header')
          
         </header>
@@ -49,4 +49,4 @@
 </body>
 
 </html>
-  /**  Route::get('', 'list')->name('list'); */
+  

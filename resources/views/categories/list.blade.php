@@ -23,7 +23,7 @@
         </form>
     </search>
 
-    <div class="app-cmp-links-bar">
+   <div class="app-cmp-links-bar">
         <nav>
             <ul class="app-cmp-links">
                 <li>

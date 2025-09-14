@@ -1,5 +1,6 @@
 @extends('products.main', [
 'title' => $product->code,
+'titleClasses' => ['app-cl-code'],
 ])
 @section('header')
 <nav>
@@ -29,7 +30,7 @@
 @section('content')
 <dl class="app-cmp-data-detail">
     <dt>Code</dt>
-    <dd>
+    <dd class="app-cl-code">
         {{ $product->code }}
     </dd>
 
@@ -38,10 +39,10 @@
         {{ $product->name }}
     </dd>
    <dt>Category</dt>
-    <dd>
+    <dd >
         @if ($product->category)
             <a href="{{ route('categories.view', ['category' => $product->category->code]) }}">
-                [{{ $product->category->code }}] {{ $product->category->name }}
+              [<span class="app-cl-code">{{ $product->category->code }}</span>] {{ $product->category->name }}
             </a>
         @else
             N/A

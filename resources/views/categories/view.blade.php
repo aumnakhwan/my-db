@@ -1,5 +1,6 @@
 @extends('categories.main', [
     'title' => $category->code,
+    'titleClasses' => ['app-cl-code'], {{-- แก้ไขตรงนี้: titleClasses แทน titleclasses --}}
 ])
 @section('header')
 <nav>
@@ -29,9 +30,9 @@
 @section('content')
     <dl class="app-cmp-data-detail">
     <dt>Code</dt>
-    <dd>
-        {{ $category->code }}
-    </dd>
+  <dd>
+    <span class="app-cl-code">{{ $category->code }}</span>
+</dd>
 
     <dt>Name</dt>
     <dd>

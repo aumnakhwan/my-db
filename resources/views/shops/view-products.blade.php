@@ -1,10 +1,10 @@
 @extends('shops.main', [
-'mainClasses' => ['app-ly-max-width'],
-'title' => "$shop->code ",
-'titleclasses'=> ['app-cl-code'],
-'subTitle'=> 'Products',
+    'mainClasses' => ['app-ly-max-width'],
+    'title' => "$shop->code ",
+    'titleClasses'=> ['app-cl-code'],
+    'subTitle'=> 'Products',
+    'subTitleClasses' => ['app-cl-sub-title'],
 ])
-
 @section('header')
     <search>
         <form action="{{ route('shops.view-products' , ['shop' => $shop->code,])  }}" method="get" class="app-cmp-search-form">
